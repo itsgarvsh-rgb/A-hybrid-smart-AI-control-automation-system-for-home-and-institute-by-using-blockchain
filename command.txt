@@ -1,0 +1,4 @@
+first start ganache 
+then open folder in vs code
+then go to terminal and run this command 
+streamlit run app.py
